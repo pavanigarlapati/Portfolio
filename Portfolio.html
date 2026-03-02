@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pavani | Web Developer</title>
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:#f1f5f9;
+    line-height:1.6;
+}
+
+/* Header */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#1e293b;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav a{
+    color:#f1f5f9;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.resume-btn{
+    padding:8px 15px;
+    background:#38bdf8;
+    color:#000;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+.resume-btn:hover{
+    background:#0ea5e9;
+}
+
+/* Hero Section */
+.hero{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero p{
+    max-width:600px;
+    margin:auto;
+    margin-top:15px;
+    color:#cbd5e1;
+}
+
+/* Section */
+section{
+    padding:60px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:28px;
+    margin-bottom:40px;
+    color:#38bdf8;
+}
+
+/* Skills */
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:20px;
+    text-align:center;
+}
+
+.skill-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-5px);
+    background:#334155;
+}
+
+.skill-card i{
+    font-size:30px;
+    margin-bottom:10px;
+    color:#38bdf8;
+}
+
+/* Projects */
+.project{
+    background:#1e293b;
+    padding:25px;
+    border-radius:10px;
+    max-width:800px;
+    margin:auto;
+}
+
+.project h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.project ul{
+    margin-left:20px;
+    color:#cbd5e1;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#1e293b;
+    margin-top:40px;
+}
+
+.social-icons a{
+    color:#f1f5f9;
+    margin:0 10px;
+    font-size:20px;
+    transition:0.3s;
+    icon-align:center
+}
+
+.social-icons a:hover{
+    color:#38bdf8;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    header{
+        flex-direction:column;
+        gap:10px;
+    }
+    nav{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Pavani Garlapati</div>
+    <nav>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button class="resume-btn" onclick="downloadResume()">Download Resume</button>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Hi, I'm <span>Pavani</span></h1>
+    <h2>Full Stack Web Developer</h2>
+    <p>I build responsive and user-friendly web applications using modern technologies like React, Node.js, and Supabase. Passionate about clean code and scalable solutions.</p>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills">
+        <div class="skill-card"><i class="fa-brands fa-html5"></i><h4>HTML5</h4></div>
+        <div class="skill-card"><i class="fa-brands fa-css3-alt"></i><h4>CSS3</h4></div>
+        <div class="skill-card"><i class="fa-brands fa-js"></i><h4>JavaScript</h4></div>
+        <div class="skill-card"><i class="fa-brands fa-react"></i><h4>React</h4></div>
+        <div class="skill-card"><i class="fa-brands fa-node-js"></i><h4>Node.js</h4></div>
+        <div class="skill-card"><i class="fa-solid fa-database"></i><h4>Supabase</h4></div>
+        <div class="skill-card"><i class="fa-brands fa-github"></i><h4>GitHub</h4></div>
+        <div class="skill-card"><i class="fa-solid fa-code"></i><h4>VS Code</h4></div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="project">
+        <h3>Court Case Management System</h3>
+        <ul>
+            <li>Designed and developed a responsive static website using HTML5 and CSS3, focusing on clean layout, semantic structure, and modern UI principles.</li>
+            <li>Implemented structured styling, reusable components, and optimized design for cross-browser compatibility and improved user experience.</li>
+        </ul>
+    </div>
+
+ <div class="project">
+        <h3>Fleet Management System</h3>
+        <ul>
+            <li>
+•Developed a Fleet Management Backend API using Node.js, Express.js, and Supabase (PostgreSQL) to handle users, vehicles, and trip management with role-based access control.
+</li>
+            <li>•Built RESTful APIs with middleware features such as request logging, rate limiting, input validation, and database-driven analytics using a clean modular architecture.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="social-icons">
+        <a href="https://github.com/pavanigarlapati" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/pavani-garlapati-30ba843b0/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Pavani Garlapati | All Rights Reserved</p>
+</footer>
+
+<script>
+function downloadResume(){
+    const link = document.createElement('a');
+    link.href = 'https://drive.google.com/file/d/1Q8kLSMtO6TMS_NxSfMTUuusz0Z14smHU/view?usp=sharing'; 
+    link.download = 'Pavani_Resume.pdf';
+    link.click();
+}
+</script>
+
+</body>
+</html>
